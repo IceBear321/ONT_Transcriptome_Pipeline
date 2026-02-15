@@ -1,0 +1,20 @@
+# Ignore large data files
+*.bam
+*.bai
+*.fa
+*.gtf
+*.gff3
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore output files
+*_assembled.gtf
+*_abund.tsv
+*.tmap
+sqanti3_out/
