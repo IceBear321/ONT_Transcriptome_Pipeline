@@ -15,7 +15,7 @@
 set -euo pipefail
 
 INPUT_GTF="${1:-stringtie_assembled.gtf}"
-REF_FASTA="${2:-/data/czh/reference_genome/zm4_NG/GCA_048417915.1_ASM4841791v1_modified.fna}"
+REF_FASTA="${2:-/path/to/genome.fa}"
 OUTPUT_FA="transcripts.fa"
 
 echo "=== Step 3: Extract Transcript Sequences ==="

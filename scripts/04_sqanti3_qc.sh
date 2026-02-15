@@ -18,8 +18,8 @@
 set -euo pipefail
 
 ISOFORM_GTF="${1:-stringtie_assembled.gtf}"
-REF_GTF="${2:-../ZM4.gtf}"
-REF_FASTA="${3:-/data/czh/reference_genome/zm4_NG/GCA_048417915.1_ASM4841791v1_modified.fna}"
+REF_GTF="${2:-/path/to/reference.gtf}"
+REF_FASTA="${3:-/path/to/genome.fa}"
 OUTPUT_PREFIX="stringtie_hq"
 OUTPUT_DIR="sqanti3_out"
 THREADS=16

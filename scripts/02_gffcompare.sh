@@ -17,7 +17,7 @@
 
 set -euo pipefail
 
-REF_GTF="${1:-../ZM4.gtf}"
+REF_GTF="${1:-/path/to/reference.gtf}"
 INPUT_GTF="${2:-stringtie_assembled.gtf}"
 OUTPUT_PREFIX="st_cmp"
 
